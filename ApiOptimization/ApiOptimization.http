@@ -1,0 +1,6 @@
+@ApiOptimization_HostAddress = http://localhost:5003
+
+GET {{ApiOptimization_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
